@@ -24,7 +24,7 @@ Copy-Item assets\secrets.example.json assets\secrets.json
 
 ```json
 {
-  "lskyApiUrl": "https://img.eehaiou.com/api/v1/upload",
+  "lskyApiUrl": "https://lsky.domain.com/api/v1/upload",
   "lskyToken": "Bearer 你的兰空图床Token",
   "githubContentsApiUrl": "https://api.github.com/repos/haiou1220/flutter_test/contents",
   "githubToken": "你的GitHubToken"

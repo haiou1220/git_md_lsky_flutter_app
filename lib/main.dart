@@ -274,6 +274,11 @@ class _MarkdownEditorPageState extends State<MarkdownEditorPage> {
   String _buildImageName(XFile image) {
     final String imageName = image.name.trim();
     if (imageName.isNotEmpty) {
+      final int extensionIndex = imageName.lastIndexOf('.');
+      if (extensionIndex > 0) {
+        return imageName.substring(0, extensionIndex);
+      }
+
       return imageName;
     }
 
@@ -604,6 +609,7 @@ class _MarkdownEditorPageState extends State<MarkdownEditorPage> {
     );
   }
 }
+
 
 
 
