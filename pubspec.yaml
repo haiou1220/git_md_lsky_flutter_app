@@ -1,0 +1,26 @@
+﻿name: git_md_app
+description: "A Flutter Markdown publisher for GitHub."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.0.0          # 用于发送兰空图床和 GitHub 的 HTTP 请求
+  image_picker: ^1.0.0 # 用于调用手机相册
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/secrets.json

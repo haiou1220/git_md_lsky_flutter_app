@@ -1,0 +1,46 @@
+﻿# Dart / Flutter 生成文件
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Flutter / Dart 构建产物
+build/
+coverage/
+**/doc/api/
+
+# Android 构建产物与本机环境
+android/.gradle/
+android/app/build/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# Android 签名文件不要提交。调试安装不需要这些文件。
+*.jks
+*.keystore
+key.properties
+
+# IDE 本机状态。必要工程配置由 pubspec 和 android/ 下的文件恢复。
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# 日志、临时文件、系统文件
+*.log
+*.class
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+.history/
+
+# Dart 混淆和符号文件
+app.*.symbols
+app.*.map.json
+
+# 本地敏感配置文件，不提交真实 Token
+assets/secrets.json
